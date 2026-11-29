@@ -1,0 +1,24 @@
+==============================================
+  System Information Report
+  Name        : Abhinav Chaudhary
+  Roll Number : 2601730306
+  Date        : Sun Nov 29 13:04:23 UTC 2026
+==============================================
+
+CPU
+  Model : 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+  Cores : 8
+
+Memory
+  Total : 7.6Gi
+  Used  : 535Mi
+
+Top 3 Processes by CPU Usage
+  PID      COMMAND                   CPU%
+  95       systemd-udevd             0.2
+  1        systemd                   0.1
+  195      rsyslogd                  0.0
+
+==============================================
+Report generated successfully.
+==============================================
